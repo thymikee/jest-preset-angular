@@ -45,7 +45,8 @@
     },
     {
       "matchPaths": ["website/package.json"],
-      "matchPackagePatterns": ["^@docusaurus", "^docusaurus"]
+      "matchPackagePatterns": ["^@docusaurus", "^docusaurus"],
+      "rangeStrategy": "in-range-only"
     },
     {
       "matchPaths": ["website/package.json"],
