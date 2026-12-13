@@ -45,12 +45,14 @@
     },
     {
       "matchPaths": ["website/package.json"],
-      "matchPackagePatterns": ["^@docusaurus", "^docusaurus"]
+      "matchPackagePatterns": ["^@docusaurus", "^docusaurus"],
+      "rangeStrategy": "in-range-only"
     },
     {
       "matchPaths": ["website/package.json"],
       "matchPackageNames": ["react", "react-dom", "@types/react"],
-      "groupName": "React packages"
+      "groupName": "React packages",
+      "rangeStrategy": "in-range-only"
     },
     {
       "matchDepTypes": ["peerDependencies"],
