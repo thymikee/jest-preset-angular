@@ -4230,12 +4230,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^24.19.5":
-  version: 24.19.5
-  resolution: "@types/node@npm:24.19.5"
+"@types/node@npm:^26.6.12":
+  version: 26.6.12
+  resolution: "@types/node@npm:26.6.12"
   dependencies:
-    undici-types: "npm:>=7.24.0 <7.24.7"
-  checksum: 10/685f15314003b3ef4b968495468b90021fcc6c721dab96dbb67bcd0b1dfca2cf987ad4b1620289161c0ce6b52c3c1632d649109ea9fbb137c097f2a8917f5cd5
+    undici-types: "npm:~8.9.0"
+  checksum: 10/118a36a9f5d69ca8b2d4e7ced7ea3c79d283f6be064da4775235c7bc0917cb44257be1d4e75811da494a7434e52a7c687a0c1513b01ddd4197385e2ce1f40fe2
   languageName: node
   linkType: hard
 
@@ -5068,11 +5068,11 @@ __metadata:
   linkType: hard
 
 "baseline-browser-mapping@npm:^2.11.12":
-  version: 2.11.44
-  resolution: "baseline-browser-mapping@npm:2.11.44"
+  version: 2.11.45
+  resolution: "baseline-browser-mapping@npm:2.11.45"
   bin:
     baseline-browser-mapping: dist/cli.cjs
-  checksum: 10/8bce8656b4c25e32ee6deaa830a5ab12aa2b08815843ff410f6900e7848d4c9b05e3dfd7606917f39a9d8fc1342266270ac1a63a390dae62e1f767090b4a1ecd
+  checksum: 10/6b6a62594b63bebf04c8f1a4cbef56c262b1d11eea903ea349f1d8c99d3b762c136bf13a5b6c7ee952244e6875d04e7c868af9c8da03ebb3534067d904e11f4c
   languageName: node
   linkType: hard
 
@@ -5273,9 +5273,9 @@ __metadata:
   linkType: hard
 
 "caniuse-lite@npm:^1.0.30001809":
-  version: 1.0.30001832
-  resolution: "caniuse-lite@npm:1.0.30001832"
-  checksum: 10/076944aa5a800842028be5c54540be4825d083807e1a5c8d2b8f6adc4c1cc6d9e1b382c582148bba3d5e75de447cd4f694276b77653332577d2306ff8a9066e2
+  version: 1.0.30001835
+  resolution: "caniuse-lite@npm:1.0.30001835"
+  checksum: 10/ed977261c5fb5b214544656f2eed853858912b3cbbe34bae65e39ea451f9e87593a4de8b2ae146331de80e04f385e08ad8b0bc306872b766b93e978b23de8d83
   languageName: node
   linkType: hard
 
@@ -7894,7 +7894,7 @@ __metadata:
     "@jest/types": "npm:^30.5.1"
     "@types/fs-extra": "npm:^11.0.4"
     "@types/jest": "npm:^30.0.0"
-    "@types/node": "npm:^24.19.5"
+    "@types/node": "npm:^26.6.12"
     "@types/semver": "npm:^7.8.0"
     angular-eslint: "npm:^22.8.0"
     babel-jest: "npm:^30.5.2"
@@ -11129,17 +11129,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici-types@npm:>=7.24.0 <7.24.7":
-  version: 7.24.6
-  resolution: "undici-types@npm:7.24.6"
-  checksum: 10/defc9538b952e3c15b8526596c591f7c1f0c7605ad27a2b7feddbea7ef2e3003f3eda2cdb051a3cb1a2185e3893100fd9cb925c799db99d48131ea63b5233d10
-  languageName: node
-  linkType: hard
-
 "undici-types@npm:~8.3.0":
   version: 8.3.0
   resolution: "undici-types@npm:8.3.0"
   checksum: 10/6681d2837ac75a75ac1cc46090aa2b8ddc7c6b8ecc295a6cdb06838752a730da3d8afeecf05e5ab7903160eafad3a8b6ffa1927e5ded260590f4d4fef18646d5
+  languageName: node
+  linkType: hard
+
+"undici-types@npm:~8.9.0":
+  version: 8.9.0
+  resolution: "undici-types@npm:8.9.0"
+  checksum: 10/8785591929de2b71d281c684e915c4a8c41becc225adbf42a3e89148f8b384724a21533494c30a1cbb85b4cbccd088d020788ff4f2d605013eb2863cd47a1639
   languageName: node
   linkType: hard
 
