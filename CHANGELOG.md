@@ -1,3 +1,13 @@
+# [18.0.0](https://github.com/thymikee/jest-preset-angular/compare/v17.0.3...v18.0.0) (2026-12-26)
+
+
+### BREAKING CHANGES
+
+* Drop support for Angular 20 ([#4324](https://github.com/thymikee/jest-preset-angular/issues/4324)) ([f2b2d2e](https://github.com/thymikee/jest-preset-angular/commit/f2b2d2ed0ea4c94610413906ae8a867c19ba81cd))
+* Drop support for Node 20 ([#4267](https://github.com/thymikee/jest-preset-angular/issues/4324)) ([b16fba9](https://github.com/thymikee/jest-preset-angular/commit/b16fba9a762c17d09e4e17f90d766232fa53a63a))
+
+
+
 ## [17.0.3](https://github.com/thymikee/jest-preset-angular/compare/v17.0.2...v17.0.3) (2026-10-13)
 
 
