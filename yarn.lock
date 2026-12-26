@@ -2716,10 +2716,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.8":
-  version: 1.1.9
-  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.9"
-  checksum: 10/e1b9a02ee31c08e1ed8c2c0475d54ba86dff82f3039c6a75666f568210043c81772a43b1c6cb1872e167d79ba6c2f9158948ca2e1500e169bc800111d6fcd2f1
+"@isaacs/nonrecursive-glob-match@npm:^1.1.10":
+  version: 1.1.10
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.10"
+  checksum: 10/9293c275442a2b431adc31470d898384832f9e4953bd5b345ea84f9f28c2d5ae184d8f11d85c1ffe1418445c72e8dde815e5dce7a60b4b1509a07a7e42b38a15
   languageName: node
   linkType: hard
 
@@ -5128,12 +5128,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"brace-expansion@npm:^5.0.12, brace-expansion@npm:^5.0.8":
-  version: 5.0.12
-  resolution: "brace-expansion@npm:5.0.12"
+"brace-expansion@npm:^5.0.8, brace-expansion@npm:^5.1.6":
+  version: 5.1.6
+  resolution: "brace-expansion@npm:5.1.6"
   dependencies:
     balanced-match: "npm:^4.0.2"
-  checksum: 10/65b550f1836e3b43f512f12afbc3be96616eee5c353e16d70181b7dffec8c08beabffb51d69a3bbdb27d675840725cbab025fda9d10716b5cda7dd864dc7bc4a
+  checksum: 10/866be7cd4fb312524ff1da81d618c05c69b71c91971482584e9957a9c6b935c1426e68aba845e486b61654122ed8e4284eb8783c9623355840c8d506049997d6
   languageName: node
   linkType: hard
 
@@ -5763,18 +5763,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dom-serializer@npm:^3.0.0":
-  version: 3.1.1
-  resolution: "dom-serializer@npm:3.1.1"
-  dependencies:
-    domelementtype: "npm:^3.0.0"
-    domhandler: "npm:^6.0.0"
-    entities: "npm:^8.0.0"
-  checksum: 10/16004bf603b85a2e0b15c4d4b5ca162c4356053eb7d9845ae05e0411a0b56449ddf76fb46e3ae954d6b720a8cc9d71ae30c22c83272eeac0102eedb218a64c80
-  languageName: node
-  linkType: hard
-
-"dom-serializer@npm:^3.2.0":
+"dom-serializer@npm:^3.0.0, dom-serializer@npm:^3.2.0":
   version: 3.2.0
   resolution: "dom-serializer@npm:3.2.0"
   dependencies:
@@ -6887,13 +6876,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^15.0.9":
-  version: 15.0.9
-  resolution: "glob@npm:15.0.9"
+"glob@npm:^15.0.10, glob@npm:^15.0.9":
+  version: 15.0.10
+  resolution: "glob@npm:15.0.10"
   dependencies:
-    minimatch: "npm:^11.0.19"
-    path-scurry: "npm:^4.1.4"
-  checksum: 10/77dedc25fab1a7aa98c013b9bcfdef3b8ce61761570bc658760b8a5dcd668aafbb83a3ac96ce4004ee42d7c030edf6c123f5d1b79e734e5eb735a52ae71281cf
+    minimatch: "npm:^11.0.22"
+    path-scurry: "npm:^4.1.5"
+  checksum: 10/0fbecd6c95f62403c11b86d03cb51eaf5eef10aefee0032a6bb1bf38d68e4ab332e931fb081b669eb306615b6f66315ba30284d40203e973061a2ba8f5791ad0
   languageName: node
   linkType: hard
 
@@ -7915,7 +7904,7 @@ __metadata:
     execa: "npm:5.1.1"
     fs-extra: "npm:^11.4.1"
     github-files-fetcher: "npm:^1.6.0"
-    glob: "npm:^15.0.9"
+    glob: "npm:^15.0.10"
     globals: "npm:^17.15.1"
     husky: "npm:^9.1.7"
     jest: "npm:^30.5.2"
@@ -8721,13 +8710,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.1, minimatch@npm:^11.0.19, minimatch@npm:^11.0.5":
-  version: 11.0.19
-  resolution: "minimatch@npm:11.0.19"
+"minimatch@npm:^11.0.1, minimatch@npm:^11.0.22, minimatch@npm:^11.0.5":
+  version: 11.0.22
+  resolution: "minimatch@npm:11.0.22"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
-    brace-expansion: "npm:^5.0.12"
-  checksum: 10/a8f03606bcc0d9e82edad9e09b615ce56552030865b82ec97fb7932728a95a540e429ddad3f60220100a26d38efbbb46b38194ceac0f3406fbf704a8f6566188
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.10"
+    brace-expansion: "npm:^5.1.6"
+  checksum: 10/ee64603e5242032b5d721ee2d720c3486f5f4d7f0d9d32c141e91e950fa2150f4fc0e8a0476edb76ca16ad67cca4833a6871726d10279c9ddb5c48979363930e
   languageName: node
   linkType: hard
 
@@ -9435,10 +9424,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^4.1.4":
-  version: 4.1.4
-  resolution: "path-scurry@npm:4.1.4"
-  checksum: 10/ecf9266044118e9f739681ba216f704752435feee4da735c7226d0f4b8ecf50ab82bd977d3ed7e9e0798a75dc4e38e051b64d6e33eb0982b8aa8d36461c0a7c8
+"path-scurry@npm:^4.1.5":
+  version: 4.1.5
+  resolution: "path-scurry@npm:4.1.5"
+  checksum: 10/5910ff0f5084d186d99eb16b7b460d9cfd0329cd8117838534397ef17b8ee4fb5cb930728b0ca3f0f56cb8ef35cb35cc117f6335a56501c8dba4b3e9fa1f2da4
   languageName: node
   linkType: hard
 
