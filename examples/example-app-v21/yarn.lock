@@ -1481,7 +1481,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jest/environment-jsdom-abstract@npm:30.5.2, @jest/environment-jsdom-abstract@npm:^30.5.1":
+"@jest/environment-jsdom-abstract@npm:30.5.2, @jest/environment-jsdom-abstract@npm:^30.5.2":
   version: 30.5.2
   resolution: "@jest/environment-jsdom-abstract@npm:30.5.2"
   dependencies:
@@ -4328,7 +4328,7 @@ __metadata:
     esbuild-register: "npm:^3.6.0"
     jest: "npm:^30.5.2"
     jest-environment-jsdom: "npm:^30.5.2"
-    jest-preset-angular: "npm:^17.0.3"
+    jest-preset-angular: "npm:^18.0.0"
     jsdom: "npm:31.2.0"
     rxjs: "npm:~7.8.2"
     ts-jest: "npm:^29.4.16"
@@ -5333,28 +5333,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jest-preset-angular@npm:^17.0.3":
-  version: 17.0.3
-  resolution: "jest-preset-angular@npm:17.0.3"
+"jest-preset-angular@npm:^18.0.0":
+  version: 18.0.0
+  resolution: "jest-preset-angular@npm:18.0.0"
   dependencies:
-    "@jest/environment-jsdom-abstract": "npm:^30.5.1"
+    "@jest/environment-jsdom-abstract": "npm:^30.5.2"
     bs-logger: "npm:^0.2.6"
     esbuild: "npm:>=0.28.0"
     esbuild-wasm: "npm:>=0.28.0"
     jest-util: "npm:^30.5.1"
     pretty-format: "npm:^30.5.1"
-    ts-jest: "npm:^29.4.12"
+    ts-jest: "npm:^29.4.15"
   peerDependencies:
-    "@angular/compiler-cli": ">=20.0.0 <23.0.0"
-    "@angular/core": ">=20.0.0 <23.0.0"
-    "@angular/platform-browser": ">=20.0.0 <23.0.0"
+    "@angular/compiler-cli": ">=21.0.0 <23.0.0"
+    "@angular/core": ">=21.0.0 <23.0.0"
+    "@angular/platform-browser": ">=21.0.0 <23.0.0"
     jest: ^30.0.0
-    jsdom: ">=26.0.0"
-    typescript: ">=5.8"
+    jsdom: ">=29.1.0"
+    typescript: ">=5.9"
   dependenciesMeta:
     esbuild:
       optional: true
-  checksum: 10/a16a754ebfdaa20c0bfaafae00ed259f0709fb823baaa836e3c0973ed3b47acad49b5ee2b96ab2fe3f5bc5b10d6fccb478647b9c62b509cd9d875cbd2511500a
+  checksum: 10/f61c1aea13405909297a4fe872f807eb6dabbe836b607f9988448fccd4f16ba44124d006e8a8fbba9fe875543f8289988c98fae2655fd8ce2eab7e3cd0003475
   languageName: node
   linkType: hard
 
@@ -7575,7 +7575,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ts-jest@npm:^29.4.12, ts-jest@npm:^29.4.16":
+"ts-jest@npm:^29.4.15, ts-jest@npm:^29.4.16":
   version: 29.4.16
   resolution: "ts-jest@npm:29.4.16"
   dependencies:
